@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@source "../views";
+@source "../../app";
+@theme {
+    --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+    --color-mabini-dark: #1a4a2e;
+    --color-mabini-mid:  #2d6a4f;
+    --color-mabini-gold: #c8a84b;
+}
